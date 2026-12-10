@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OpenObserve is an open source petabyte-scale observability platform with unified logs, metrics, traces, and front-end telemetry in a single UI with SQL and PromQL querying. The HTTP API exposes ingestion, search, alerting, dashboards, pipelines, RUM, and administration endpoints.
+OpenObserve is an open‑source, cloud‑native observability platform that provides unified logs, metrics, traces and front‑end telemetry. It supports petabyte‑scale data, offers SQL and PromQL querying, and includes a web UI for dashboards, alerts, pipelines and real‑user monitoring. The platform can be self‑hosted under the AGPL‑3.0 license and integrates with various data sources via its HTTP API.
 
 **Areas:** Observability · Logs · Metrics · Traces · RUM · Open Source
 
@@ -106,7 +106,7 @@ Everything profiled for OpenObserve is published on APIs.io rather than in this 
 - [OpenObserve Traces API](https://apis.io/apis/openobserve/openobserve-traces-api/) — Traces data ingestion operations
 - [OpenObserve Users API](https://apis.io/apis/openobserve/openobserve-users-api/) — Users retrieval & management operations
 - [OpenObserve Rate Limit API](https://apis.io/apis/openobserve/openobserve-rate-limit-api/) — Ratelimit operations
-- [OpenObserve Service Accounts API](https://apis.io/apis/openobserve/openobserve-service-accounts-api/) — The Service Accounts API from OpenObserve — 2 operation(s) for service accounts.
+- [OpenObserve Service Accounts API](https://apis.io/apis/openobserve/openobserve-service-accounts-api/) — The Service Accounts API from OpenObserve, for service accounts.
 
 ### Published properties
 
@@ -122,7 +122,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openobserve Agentic Access](https://apis.io/agentic-access/openobserve/openobserve-agentic-access/)
+- [OpenObserve Agentic Access](https://apis.io/agentic-access/openobserve/openobserve-agentic-access/)
+
+#### JSON Schema (56)
+
+The data models the API reads and writes.
+
+- [Alert](https://apis.io/schemas/openobserve/openobserve-alert/)
+- [AlertHistoryEntry](https://apis.io/schemas/openobserve/openobserve-alert-history-entry/)
+- [AnomalyAlertFields](https://apis.io/schemas/openobserve/openobserve-anomaly-alert-fields/)
+- [AssumeServiceAccountRequest](https://apis.io/schemas/openobserve/openobserve-assume-service-account-request/)
+- [AssumeServiceAccountResponse](https://apis.io/schemas/openobserve/openobserve-assume-service-account-response/)
+- [BackfillJobStatus](https://apis.io/schemas/openobserve/openobserve-backfill-job-status/)
+- [BackfillRequest](https://apis.io/schemas/openobserve/openobserve-backfill-request/)
+- [BulkDeleteRequest](https://apis.io/schemas/openobserve/openobserve-bulk-delete-request/)
+- [BulkDeleteResponse](https://apis.io/schemas/openobserve/openobserve-bulk-delete-response/)
+- [CorrelationRequest](https://apis.io/schemas/openobserve/openobserve-correlation-request/)
+- [CorrelationResponse](https://apis.io/schemas/openobserve/openobserve-correlation-response/)
+- [CrossLink](https://apis.io/schemas/openobserve/openobserve-cross-link/)
+- [Dashboard](https://apis.io/schemas/openobserve/openobserve-dashboard/)
+- [DestinationType](https://apis.io/schemas/openobserve/openobserve-destination-type/)
+- [DimensionAnalyticsSummary](https://apis.io/schemas/openobserve/openobserve-dimension-analytics-summary/)
+- [Edge](https://apis.io/schemas/openobserve/openobserve-edge/)
+- [EnrichmentTableUrlRequest](https://apis.io/schemas/openobserve/openobserve-enrichment-table-url-request/)
+- [FieldAlias](https://apis.io/schemas/openobserve/openobserve-field-alias/)
+- [Folder](https://apis.io/schemas/openobserve/openobserve-folder/)
+- [GlobalDeduplicationConfig](https://apis.io/schemas/openobserve/openobserve-global-deduplication-config/)
+- [Incident](https://apis.io/schemas/openobserve/openobserve-incident/)
+- [IncidentStats](https://apis.io/schemas/openobserve/openobserve-incident-stats/)
+- [IncidentWithAlerts](https://apis.io/schemas/openobserve/openobserve-incident-with-alerts/)
+- [ListAlertsResponseBodyItem](https://apis.io/schemas/openobserve/openobserve-list-alerts-response-body-item/)
+- [ListDashboardsResponseBodyItem](https://apis.io/schemas/openobserve/openobserve-list-dashboards-response-body-item/)
+- …and 31 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openobserve Context](https://apis.io/jsonld/openobserve/openobserve-context/)
 
 #### Collections (34)
 
@@ -155,31 +192,38 @@ Postman and Open Collection request collections.
 - [openobserve Actions Saved Views API](https://apis.io/collections/openobserve/open-openobserve-saved-views-api/)
 - …and 9 more published on APIs.io
 
-#### Security (3)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OpenObserve API Rules](https://apis.io/rules/openobserve/openobserve-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openobserve Authentication](https://apis.io/security/openobserve/openobserve-authentication/)
-- [Openobserve Domain Security](https://apis.io/security/openobserve/openobserve-domain-security/)
-- [Openobserve Trust Center](https://apis.io/security/openobserve/openobserve-trust-center/)
+- [OpenObserve Authentication](https://apis.io/security/openobserve/openobserve-authentication/)
+- [OpenObserve Domain Security](https://apis.io/security/openobserve/openobserve-domain-security/)
+- [OpenObserve Trust Center](https://apis.io/security/openobserve/openobserve-trust-center/)
+- [OpenObserve Vulnerability Disclosure](https://apis.io/security/openobserve/openobserve-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openobserve Plans Pricing](https://apis.io/plans/openobserve/openobserve-plans-pricing/)
+- [OpenObserve Plans Pricing](https://apis.io/plans/openobserve/openobserve-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openobserve Rate Limits](https://apis.io/rate-limits/openobserve/openobserve-rate-limits/)
+- [OpenObserve Rate Limits](https://apis.io/rate-limits/openobserve/openobserve-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openobserve Finops](https://apis.io/finops/openobserve/openobserve-finops/)
+- [OpenObserve Finops](https://apis.io/finops/openobserve/openobserve-finops/)
 
 ## Where to find this API
 
@@ -187,22 +231,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://openobserve.ai)
 - [Documentation](https://openobserve.ai/docs/)
+- [Getting started](https://openobserve.ai/docs/integration/cloud/aws/quick-setup/)
+- [API reference](https://openobserve.ai/docs/reference/api/)
+- [Pricing](https://openobserve.ai/pricing/)
 - [Blog](https://openobserve.ai/blog/)
+- [Compliance](https://security.openobserve.ai/)
+- [Privacy policy](https://openobserve.ai/legal/privacy-policy/)
+- [Status](https://status.openobserve.ai/status/bwRvRRG31ZfBKj02x42ier)
 
 ## API Evangelist rating
 
-**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 46.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 39.5 |
+| Contract quality | 52.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 46.4** — agent-ready (gated down from agent-native)
+**Agent readiness 46.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,6 +277,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
